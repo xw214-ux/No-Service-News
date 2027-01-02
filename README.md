@@ -1,6 +1,6 @@
 # No Service
 
-An independent site for underground bass music: deep dubstep, 140, dubwise and jungle. Each record links back to the artist or label that released it.
+No Service is mostly an exploratory tool for digging, laid out like a blog. It helps me find underground bass music that fits the tastes I build, across deep dubstep, 140, dubwise and jungle. The records that make it are collected here, with links back to the artist or label that released them.
 
 **Live site: [noservice.online](https://noservice.online/)**
 
